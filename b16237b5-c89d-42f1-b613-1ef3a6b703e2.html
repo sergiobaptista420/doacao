@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajude Sergio Baptista e sua família | Help Sergio Baptista | Bantu Sergio Baptista</title>
+    <meta name="description" content="Site de doações em português, inglês e indonésio. Sou trabalhador e estou passando por dificuldades financeiras.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4a6fa5",
+                        secondary: "#166534",
+                        compassion: "#991b1b"
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .language-selector {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        .language-flag {
+            width: 30px;
+            height: 20px;
+            margin-right: 5px;
+            vertical-align: middle;
+        }
+        [data-language] {
+            display: none;
+        }
+        [data-language].active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-100 text-gray-800">
+    <div class="language-selector bg-white p-2 rounded shadow-lg">
+        <select id="languageSwitch" class="border rounded p-1">
+            <option value="pt">🇧🇷 Português</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="id">🇮🇩 Bahasa Indonesia</option>
+        </select>
+    </div>
+
+    <!-- Portuguese Version -->
+    <div data-language="pt" class="active">
+        <header class="bg-compassion text-white py-6 shadow-lg">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">Preciso da Sua Ajuda</h1>
+                <p class="text-xl">Qualquer valor faz diferença na vida da minha família</p>
+            </div>
+        </header>
+
+        <main class="container mx-auto px-4 py-8">
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/3">
+                        <img src="https://picsum.photos/400/500?random=1" alt="Sergio com sua família" class="w-full rounded-lg shadow" loading="lazy">
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="text-2xl font-bold text-compassion mb-4">Minha História</h2>
+                        <p class="mb-4 text-lg leading-relaxed">Meu nome é <strong>Sergio Baptista</strong>, sempre fui um trabalhador dedicado, mas infelizmente me enrolei com dívidas e agora estou passando por um dos momentos mais difíceis da minha vida.</p>
+                        <p class="mb-4 text-lg leading-relaxed">Eu, minha esposa e minha filha vivemos apenas para pagar contas. Não temos momentos de lazer, não saímos para nos divertir. Trabalhamos incansavelmente, mas mal conseguimos pagar o mínimo para sobreviver.</p>
+                        <p class="mb-4 text-lg leading-relaxed">Estou com várias contas atrasadas e a cada dia fica mais difícil. Meu maior sonho é quitar essas dívidas para poder investir em algo sólido e dar uma vida digna para minha família, sem precisar passar por necessidades.</p>
+                        <div class="bg-red-50 border-l-4 border-compassion p-4 mb-6">
+                            <p class="text-compassion font-medium">"Estou desesperado por ajuda. Qualquer valor, por menor que seja, vai fazer uma enorme diferença para nós."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <h2 class="text-2xl font-bold text-compassion mb-6 text-center">Como Você Pode Ajudar</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Faça uma Doação</h3>
+                        <p class="mb-4">Sua contribuição via PayPal nos ajudará a:</p>
+                        <ul class="list-disc pl-5 mb-6 space-y-2">
+                            <li>Quitar dívidas urgentes</li>
+                            <li>Pagar contas básicas atrasadas</li>
+                            <li>Garantir o sustento da minha família</li>
+                            <li>Investir em um futuro melhor</li>
+                        </ul>
+                        <a href="https://www.paypal.com/ncp/payment/HN9XYA9AZV8JY" 
+                           class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Doar Agora via PayPal
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Entre em Contato</h3>
+                        <p class="mb-4">Se preferir ajudar de outra forma ou quiser conversar, estou disponível no WhatsApp:</p>
+                        <div class="flex items-center mb-4">
+                            <span class="bg-gray-200 p-2 rounded-full mr-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </span>
+                            <span class="text-lg">(+55) 11 9400-33603</span>
+                        </div>
+                        <a href="https://wa.me/5511940033603" 
+                           class="block w-full bg-green-500 hover:bg-green-600 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Falar com Sergio no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-compassion text-white rounded-lg shadow-md p-6 text-center">
+                <h2 class="text-2xl font-bold mb-4">Mensagem de Coração</h2>
+                <p class="text-xl mb-6">"Nunca imaginei que precisaria pedir ajuda assim, mas a situação está crítica. Prometo que cada centavo será usado para melhorar a vida da minha família e sair dessa situação difícil."</p>
+                <p class="italic">- Sergio Baptista</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- English Version -->
+    <div data-language="en">
+        <header class="bg-compassion text-white py-6 shadow-lg">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">I Need Your Help</h1>
+                <p class="text-xl">Any amount makes a difference for my family</p>
+            </div>
+        </header>
+
+        <main class="container mx-auto px-4 py-8">
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/3">
+                        <img src="https://picsum.photos/400/500?random=2" alt="Sergio with his family" class="w-full rounded-lg shadow" loading="lazy">
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="text-2xl font-bold text-compassion mb-4">My Story</h2>
+                        <p class="mb-4 text-lg leading-relaxed">My name is <strong>Sergio Baptista</strong>. I've always been a hard worker, but unfortunately I got into debt and now I'm going through one of the toughest times of my life.</p>
+                        <p class="mb-4 text-lg leading-relaxed">My wife, my daughter and I live just to pay bills. We have no leisure time, we don't go out to have fun. We work tirelessly, but we barely manage to pay the minimum to survive.</p>
+                        <p class="mb-4 text-lg leading-relaxed">I have several overdue bills and it gets harder every day. My biggest dream is to pay off these debts so I can invest in something solid and give my family a decent life without having to go through hardships.</p>
+                        <div class="bg-red-50 border-l-4 border-compassion p-4 mb-6">
+                            <p class="text-compassion font-medium">"I'm desperate for help. Any amount, no matter how small, will make a huge difference for us."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <h2 class="text-2xl font-bold text-compassion mb-6 text-center">How You Can Help</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Make a Donation</h3>
+                        <p class="mb-4">Your PayPal contribution will help us to:</p>
+                        <ul class="list-disc pl-5 mb-6 space-y-2">
+                            <li>Pay off urgent debts</li>
+                            <li>Pay overdue basic bills</li>
+                            <li>Ensure my family's livelihood</li>
+                            <li>Invest in a better future</li>
+                        </ul>
+                        <a href="https://www.paypal.com/ncp/payment/HN9XYA9AZV8JY" 
+                           class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Donate Now via PayPal
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Contact Me</h3>
+                        <p class="mb-4">If you prefer to help in another way or want to talk, I'm available on WhatsApp:</p>
+                        <div class="flex items-center mb-4">
+                            <span class="bg-gray-200 p-2 rounded-full mr-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </span>
+                            <span class="text-lg">(+55) 11 9400-33603</span>
+                        </div>
+                        <a href="https://wa.me/5511940033603" 
+                           class="block w-full bg-green-500 hover:bg-green-600 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Chat with Sergio on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-compassion text-white rounded-lg shadow-md p-6 text-center">
+                <h2 class="text-2xl font-bold mb-4">From the Heart</h2>
+                <p class="text-xl mb-6">"I never imagined I would need to ask for help like this, but the situation is critical. I promise every penny will be used to improve my family's life and get us out of this difficult situation."</p>
+                <p class="italic">- Sergio Baptista</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Indonesian Version -->
+    <div data-language="id">
+        <header class="bg-compassion text-white py-6 shadow-lg">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">Saya Membutuhkan Bantuan Anda</h1>
+                <p class="text-xl">Jumlah berapa pun akan membuat perbedaan bagi keluarga saya</p>
+            </div>
+        </header>
+
+        <main class="container mx-auto px-4 py-8">
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/3">
+                        <img src="https://picsum.photos/400/500?random=3" alt="Sergio dengan keluarganya" class="w-full rounded-lg shadow" loading="lazy">
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="text-2xl font-bold text-compassion mb-4">Cerita Saya</h2>
+                        <p class="mb-4 text-lg leading-relaxed">Nama saya <strong>Sergio Baptista</strong>. Saya selalu menjadi pekerja keras, tapi sayangnya saya terjerat hutang dan sekarang saya sedang mengalami masa-masa tersulit dalam hidup saya.</p>
+                        <p class="mb-4 text-lg leading-relaxed">Saya, istri dan anak perempuan saya hidup hanya untuk membayar tagihan. Kami tidak punya waktu luang, kami tidak pergi bersenang-senang. Kami bekerja tanpa lelah, tapi kami hampir tidak bisa membayar minimum untuk bertahan hidup.</p>
+                        <p class="mb-4 text-lg leading-relaxed">Saya memiliki beberapa tagihan yang tertunda dan semakin sulit setiap hari. Impian terbesar saya adalah melunasi hutang ini sehingga saya bisa berinvestasi pada sesuatu yang solid dan memberikan kehidupan yang layak untuk keluarga saya tanpa harus melalui kesulitan.</p>
+                        <div class="bg-red-50 border-l-4 border-compassion p-4 mb-6">
+                            <p class="text-compassion font-medium">"Saya sangat membutuhkan bantuan. Jumlah berapa pun, sekecil apa pun, akan membuat perbedaan besar bagi kami."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <h2 class="text-2xl font-bold text-compassion mb-6 text-center">Bagaimana Anda Bisa Membantu</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Beri Donasi</h3>
+                        <p class="mb-4">Kontribusi Anda melalui PayPal akan membantu kami untuk:</p>
+                        <ul class="list-disc pl-5 mb-6 space-y-2">
+                            <li>Melunasi hutang mendesak</li>
+                            <li>Membayar tagihan dasar yang tertunda</li>
+                            <li>Menjamin penghidupan keluarga saya</li>
+                            <li>Berinvestasi untuk masa depan yang lebih baik</li>
+                        </ul>
+                        <a href="https://www.paypal.com/ncp/payment/HN9XYA9AZV8JY" 
+                           class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Donasi Sekarang via PayPal
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-compassion mb-4">Hubungi Saya</h3>
+                        <p class="mb-4">Jika Anda lebih suka membantu dengan cara lain atau ingin berbicara, saya tersedia di WhatsApp:</p>
+                        <div class="flex items-center mb-4">
+                            <span class="bg-gray-200 p-2 rounded-full mr-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </span>
+                            <span class="text-lg">(+55) 11 9400-33603</span>
+                        </div>
+                        <a href="https://wa.me/5511940033603" 
+                           class="block w-full bg-green-500 hover:bg-green-600 text-white text-center font-bold py-3 px-6 rounded-lg transition duration-200">
+                            Chat dengan Sergio di WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-compassion text-white rounded-lg shadow-md p-6 text-center">
+                <h2 class="text-2xl font-bold mb-4">Pesan dari Hati</h2>
+                <p class="text-xl mb-6">"Saya tidak pernah membayangkan akan membutuhkan bantuan seperti ini, tapi situasinya kritis. Saya janji setiap sen akan digunakan untuk meningkatkan kehidupan keluarga saya dan mengeluarkan kami dari situasi sulit ini."</p>
+                <p class="italic">- Sergio Baptista</p>
+            </section>
+        </main>
+    </div>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">© 2023 Sergio Baptista - All rights reserved</p>
+            <p class="text-gray-400">This website was created to ask for help in a time of extreme need</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language switching functionality
+        document.getElementById('languageSwitch').addEventListener('change', function() {
+            const lang = this.value;
+            document.querySelectorAll('[data-language]').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.querySelector(`[data-language="${lang}"]`).classList.add('active');
+        });
+
+        // Prevent links from opening in new window
+        document.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                if(this.getAttribute('href').startsWith('http') && !this.getAttribute('href').includes(window.location.host)) {
+                    e.preventDefault();
+                    window.open(this.getAttribute('href'), '_blank');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
